@@ -40,5 +40,3 @@ I'm a **Computer Science Student** and a **graphic designer**, passionate about 
 
 * 📧 Email: *[ayoubrhiate5@gmail.com](mailto:ayoubrhiate5@gmail.com)*
 * 💼 LinkedIn: *[Ayoub Rhiate](https://www.linkedin.com/in/ayoub-rhiate/)*
-
----
